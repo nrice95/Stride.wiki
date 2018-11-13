@@ -33,7 +33,7 @@
 | `updated_at`      | datetime  | not null                       |
 
 
-## `wourkout stats`
+## `activity stats`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
