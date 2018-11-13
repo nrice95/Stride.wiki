@@ -1,6 +1,6 @@
 # Database Schema
 
-## `users`
+## `athletes`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -18,16 +18,16 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `user_id`        | integer    | not null, foreign key         |
-| `route_map_data`           | ???    | not null,  |               
+| `activity_id`        | integer    | not null, foreign key         |
+| `route_map_data`           | polyline    | not null,  |               
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
   
-## `workouts`
+## `activities`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `user_id`            | integer   | not null, foreign key          |
+| `athlete_id`            | integer   | not null, foreign key          |
 | `route_id`           | integer   | not null, foreign key                     |      
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
@@ -37,7 +37,16 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `workout_id`         | integer   | not null, foreign key |
-| `description`        | string   | not null  |             
+| `activity_id`         | integer   | not null, foreign key |
+| `description`        | string   | not null  |    
+| `title` | string | not null | 
+| `sport` | string | not null |        
+| `distance` | float | not null |
+| `duration_hours` | integer | not null |
+| `duration_minutes` | integer | not null |
+| `duration_seconds` | integer | not null |
+| `elevation` | integer |  |
+| `pace` | float | not null|
+| `run_type` | string | |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
